@@ -52,11 +52,11 @@ shreyash@github:~$ git log --merged --author=shreyash --upstream
 <!-- OSS-RECENT:START -->
 - `2026-12-24` **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** ★188.7k · [fix(blocks): yield FileReadBlock rows as separate delimiter chunks](https://github.com/Significant-Gravitas/AutoGPT/pull/16573)
 - `2026-12-24` **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** ★188.7k · [fix(backend): accept sub_autopilot_session_id in get_sub_session_result](https://github.com/Significant-Gravitas/AutoGPT/pull/17263)
-- `2026-12-17` **[mohitsoni48/TurboLLM](https://github.com/mohitsoni48/TurboLLM)** ★305 · [Add experimental moshi.cpp engine for recorded PersonaPlex turns](https://github.com/mohitsoni48/TurboLLM/pull/391)
-- `2026-12-17` **[mohitsoni48/TurboLLM](https://github.com/mohitsoni48/TurboLLM)** ★305 · [Add an experimental Strata engine (Strata v0.2.30)](https://github.com/mohitsoni48/TurboLLM/pull/371)
-- `2026-12-17` **[mohitsoni48/TurboLLM](https://github.com/mohitsoni48/TurboLLM)** ★305 · [Add 1Cat-vLLM support (#346)](https://github.com/mohitsoni48/TurboLLM/pull/378)
-- `2026-11-23` **[mohitsoni48/TurboLLM](https://github.com/mohitsoni48/TurboLLM)** ★305 · [feat: fork a chat or Code session from a message into a new one](https://github.com/mohitsoni48/TurboLLM/pull/337)
-- `2026-11-23` **[mohitsoni48/TurboLLM](https://github.com/mohitsoni48/TurboLLM)** ★305 · [fix(engines): size the in-app build's -j to free memory and CPUs](https://github.com/mohitsoni48/TurboLLM/pull/336)
+- `2026-12-17` **[mohitsoni48/TurboLLM](https://github.com/mohitsoni48/TurboLLM)** ★306 · [Add experimental moshi.cpp engine for recorded PersonaPlex turns](https://github.com/mohitsoni48/TurboLLM/pull/391)
+- `2026-12-17` **[mohitsoni48/TurboLLM](https://github.com/mohitsoni48/TurboLLM)** ★306 · [Add an experimental Strata engine (Strata v0.2.30)](https://github.com/mohitsoni48/TurboLLM/pull/371)
+- `2026-12-17` **[mohitsoni48/TurboLLM](https://github.com/mohitsoni48/TurboLLM)** ★306 · [Add 1Cat-vLLM support (#346)](https://github.com/mohitsoni48/TurboLLM/pull/378)
+- `2026-11-23` **[mohitsoni48/TurboLLM](https://github.com/mohitsoni48/TurboLLM)** ★306 · [feat: fork a chat or Code session from a message into a new one](https://github.com/mohitsoni48/TurboLLM/pull/337)
+- `2026-11-23` **[mohitsoni48/TurboLLM](https://github.com/mohitsoni48/TurboLLM)** ★306 · [fix(engines): size the in-app build's -j to free memory and CPUs](https://github.com/mohitsoni48/TurboLLM/pull/336)
 - `2026-11-20` **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** ★188.7k · [fix(backend): keep the live Marketplace version when an older one is rejected](https://github.com/Significant-Gravitas/AutoGPT/pull/16881)
 <!-- OSS-RECENT:END -->
 
